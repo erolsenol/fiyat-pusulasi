@@ -1,0 +1,32 @@
+name: Sorun bildirimi
+description: Bağlantı, kurulum veya karşılaştırma sorununu bildir.
+title: "[Destek]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Bu talep herkese açıktır. Parola, çerez, bağlantı anahtarı, kişisel bilgi veya tam arama geçmişi eklemeyin."
+  - type: input
+    id: app-version
+    attributes:
+      label: Uygulama ve uzantı sürümü
+      placeholder: "Örnek: uygulama 0.6.0, uzantı 0.6.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: macOS ve Chrome sürümü
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Tekrar adımları
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Beklenen ve gerçekleşen davranış
+    validations:
+      required: true
